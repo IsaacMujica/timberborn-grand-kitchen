@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "GrandKitchen.CookHat.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "HH_GrandKitchen.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "JobHats/GrandKitchen.CookHat.Folktails.Model.blueprint"
+  }
+}

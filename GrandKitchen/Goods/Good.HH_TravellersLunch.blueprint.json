@@ -1,0 +1,34 @@
+{
+  "GoodSpec": {
+    "Id": "HH_TravellersLunch",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [
+      {
+        "NeedId": "Hunger",
+        "Points": 0.3
+      },
+      {
+        "NeedId": "HH_HeartyMeals",
+        "Points": 0.2
+      }
+    ],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.93,
+      "g": 0.87,
+      "b": 0.75,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Food",
+    "GoodOrder": 9310,
+    "Icon": "Sprites/Goods/HH_TravellersLunchIcon",
+    "ForceImport": true,
+    "DisplayNameLocKey": "Good.HH_TravellersLunch.DisplayName",
+    "PluralDisplayNameLocKey": "Good.HH_TravellersLunch.PluralDisplayName"
+  }
+}

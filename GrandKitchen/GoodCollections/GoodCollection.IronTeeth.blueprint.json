@@ -1,0 +1,10 @@
+{
+  "GoodCollectionSpec": {
+    "CollectionId": "IronTeeth",
+    "Goods#append": [
+      "HH_NightShiftBox",
+      "HH_EngineersBreakfastTin",
+      "HH_FoundryFeastCrate"
+    ]
+  }
+}

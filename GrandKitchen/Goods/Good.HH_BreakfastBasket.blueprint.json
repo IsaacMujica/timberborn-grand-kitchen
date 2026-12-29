@@ -1,0 +1,34 @@
+{
+  "GoodSpec": {
+    "Id": "HH_BreakfastBasket",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [
+      {
+        "NeedId": "Hunger",
+        "Points": 0.3
+      },
+      {
+        "NeedId": "HH_HeartyMeals",
+        "Points": 0.2
+      }
+    ],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.77,
+      "g": 0.59,
+      "b": 0.35,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Food",
+    "GoodOrder": 9300,
+    "Icon": "Sprites/Goods/HH_BreakfastBasketIcon",
+    "ForceImport": true,
+    "DisplayNameLocKey": "Good.HH_BreakfastBasket.DisplayName",
+    "PluralDisplayNameLocKey": "Good.HH_BreakfastBasket.PluralDisplayName"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "Name": "Beaver Grand Kitchen",
+  "Version": "0.3.4",
+  "Id": "Isaac.HearthAndHarvest.GrandKitchen",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "A huge late-game kitchen for each faction: 15 cooks work three recipes at once, with Attached Storage on its walls, roof and floor. Needs Beaver Hearth & Harvest.",
+  "RequiredMods": [
+    {
+      "Id": "Isaac.HearthAndHarvest",
+      "MinimumVersion": "0.4.5"
+    },
+    {
+      "Id": "LocalAI.TimberbornAttachedStorage",
+      "MinimumVersion": "0.4.0"
+    },
+    {
+      "Id": "eMka.ModSettings",
+      "MinimumVersion": "1.1.1.0"
+    },
+    {
+      "Id": "Harmony",
+      "MinimumVersion": "2.4.1"
+    }
+  ],
+  "OptionalMods": [
+    {
+      "Id": "LocalAI.TimberbornBetterToolbar",
+      "MinimumVersion": "0.6.8.0"
+    },
+    {
+      "Id": "LocalAI.BeaverKit",
+      "MinimumVersion": "0.4.0.0"
+    }
+  ]
+}

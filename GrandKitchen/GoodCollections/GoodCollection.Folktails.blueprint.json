@@ -1,0 +1,10 @@
+{
+  "GoodCollectionSpec": {
+    "CollectionId": "Folktails",
+    "Goods#append": [
+      "HH_BreakfastBasket",
+      "HH_TravellersLunch",
+      "HH_GrandFeastBanquet"
+    ]
+  }
+}

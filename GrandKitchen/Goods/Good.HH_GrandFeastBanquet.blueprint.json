@@ -1,0 +1,34 @@
+{
+  "GoodSpec": {
+    "Id": "HH_GrandFeastBanquet",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [
+      {
+        "NeedId": "Hunger",
+        "Points": 0.3
+      },
+      {
+        "NeedId": "HH_HeartyMeals",
+        "Points": 0.2
+      }
+    ],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.82,
+      "g": 0.84,
+      "b": 0.85,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Food",
+    "GoodOrder": 9320,
+    "Icon": "Sprites/Goods/HH_GrandFeastBanquetIcon",
+    "ForceImport": true,
+    "DisplayNameLocKey": "Good.HH_GrandFeastBanquet.DisplayName",
+    "PluralDisplayNameLocKey": "Good.HH_GrandFeastBanquet.PluralDisplayName"
+  }
+}

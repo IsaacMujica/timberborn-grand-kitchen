@@ -1,0 +1,34 @@
+{
+  "GoodSpec": {
+    "Id": "HH_EngineersBreakfastTin",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [
+      {
+        "NeedId": "Hunger",
+        "Points": 0.3
+      },
+      {
+        "NeedId": "HH_HeartyMealsIT",
+        "Points": 0.2
+      }
+    ],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.67,
+      "g": 0.69,
+      "b": 0.72,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Food",
+    "GoodOrder": 11310,
+    "Icon": "Sprites/Goods/HH_EngineersBreakfastTinIcon",
+    "ForceImport": true,
+    "DisplayNameLocKey": "Good.HH_EngineersBreakfastTin.DisplayName",
+    "PluralDisplayNameLocKey": "Good.HH_EngineersBreakfastTin.PluralDisplayName"
+  }
+}

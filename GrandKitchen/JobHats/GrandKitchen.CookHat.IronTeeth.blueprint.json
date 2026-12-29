@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "GrandKitchen.CookHat.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "HH_RationWorks.IronTeeth"
+    ],
+    "Priority": 10,
+    "HatModel": "JobHats/GrandKitchen.CookHat.IronTeeth.Model.blueprint"
+  }
+}

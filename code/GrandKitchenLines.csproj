@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Three recipe lines for the Grand Kitchen and the Ration Works. Game, Mod Settings and Harmony DLLs are referenced in place, never copied. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Nullable>disable</Nullable>
+    <AssemblyName>GrandKitchenLines</AssemblyName>
+    <RootNamespace>GrandKitchenLines</RootNamespace>
+    <Version>0.3.3.0</Version>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <!-- No local paths in the DLL: sources and the .build artifacts (obj) map to /src. -->
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+    <!-- The Steam library that holds Timberborn: dotnet build -c Release -p:SteamLibrary=D:/SteamLibrary -->
+    <SteamLibrary Condition="'$(SteamLibrary)' == ''">C:/Program Files (x86)/Steam</SteamLibrary>
+    <TimberbornManagedDirectory Condition="'$(TimberbornManagedDirectory)' == ''">$(SteamLibrary)/steamapps/common/Timberborn/Timberborn_Data/Managed</TimberbornManagedDirectory>
+    <TimberbornHarmonyDirectory Condition="'$(TimberbornHarmonyDirectory)' == ''">$(SteamLibrary)/steamapps/workshop/content/1062090/3284904751</TimberbornHarmonyDirectory>
+    <TimberbornModSettingsDirectory Condition="'$(TimberbornModSettingsDirectory)' == ''">$(SteamLibrary)/steamapps/workshop/content/1062090/3283831040/version-1.1/Scripts</TimberbornModSettingsDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+    <!-- The buildings that go into the Hearth & Harvest toolbar group (src/ToolbarGroup.cs). -->
+    <EmbeddedResource Include="ToolbarGroup.txt" LogicalName="ToolbarGroup.txt" />
+    <GameReference Include="UnityEngine.CoreModule;UnityEngine.UIElementsModule;Bindito.Core;System.Collections.Immutable;Timberborn.BaseComponentSystem;Timberborn.BehaviorSystem;Timberborn.BlockSystem;Timberborn.BlueprintSystem;Timberborn.Common;Timberborn.CoreUI;Timberborn.DropdownSystem;Timberborn.EntityPanelSystem;Timberborn.EntitySystem;Timberborn.Goods;Timberborn.InventorySystem;Timberborn.Localization;Timberborn.ModManagerScene;Timberborn.Modding;Timberborn.Persistence;Timberborn.SettingsSystem;Timberborn.SingletonSystem;Timberborn.TemplateInstantiation;Timberborn.WorkSystem;Timberborn.Workshops;Timberborn.WorldPersistence;Timberborn.TickSystem;Timberborn.SpriteOperations;Timberborn.ToolButtonSystem;Timberborn.Buildings;Timberborn.TooltipSystem;Timberborn.GoodsUI;Timberborn.WorkshopsUI" />
+    <Reference Include="@(GameReference)" HintPath="$(TimberbornManagedDirectory)/%(Identity).dll" Private="false" />
+    <Reference Include="ModSettings.Core" HintPath="$(TimberbornModSettingsDirectory)/ModSettings.Core.dll" Private="false" />
+    <Reference Include="ModSettings.Common" HintPath="$(TimberbornModSettingsDirectory)/ModSettings.Common.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(TimberbornHarmonyDirectory)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>

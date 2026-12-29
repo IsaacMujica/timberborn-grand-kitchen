@@ -1,0 +1,8 @@
+HH_GrandKitchen.Folktails=Grill.Folktails;TriplePlatform.Folktails*7x5
+HH_RationWorks.IronTeeth=FoodFactory.IronTeeth;TriplePlatform.IronTeeth*7x5
+good:HH_BreakfastBasket
+good:HH_EngineersBreakfastTin
+good:HH_FoundryFeastCrate
+good:HH_GrandFeastBanquet
+good:HH_NightShiftBox
+good:HH_TravellersLunch

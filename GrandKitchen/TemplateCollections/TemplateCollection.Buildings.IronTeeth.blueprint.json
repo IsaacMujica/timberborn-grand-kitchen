@@ -1,0 +1,8 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "Buildings.IronTeeth",
+    "Blueprints#append": [
+      "Buildings/Food/HH_RationWorks/HH_RationWorks.IronTeeth.blueprint"
+    ]
+  }
+}

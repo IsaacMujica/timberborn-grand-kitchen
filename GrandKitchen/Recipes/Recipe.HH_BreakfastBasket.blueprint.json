@@ -1,0 +1,38 @@
+{
+  "RecipeSpec": {
+    "Id": "HH_BreakfastBasket",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.HH_BreakfastBasket.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Potato",
+        "Amount": 2
+      },
+      {
+        "Id": "Berries",
+        "Amount": 2
+      },
+      {
+        "Id": "MaplePastry",
+        "Amount": 1
+      },
+      {
+        "Id": "HH_SunflowerOil",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "HH_BreakfastBasket",
+        "Amount": 2
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/Goods/HH_BreakfastBasketIcon"
+  }
+}

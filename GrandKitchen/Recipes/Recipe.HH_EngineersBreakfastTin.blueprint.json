@@ -1,0 +1,38 @@
+{
+  "RecipeSpec": {
+    "Id": "HH_EngineersBreakfastTin",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.HH_EngineersBreakfastTin.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Cassava",
+        "Amount": 2
+      },
+      {
+        "Id": "MangroveFruit",
+        "Amount": 1
+      },
+      {
+        "Id": "Berries",
+        "Amount": 1
+      },
+      {
+        "Id": "Coffee",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "HH_EngineersBreakfastTin",
+        "Amount": 2
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/Goods/HH_EngineersBreakfastTinIcon"
+  }
+}

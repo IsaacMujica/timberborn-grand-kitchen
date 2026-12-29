@@ -1,0 +1,3 @@
+[HearthAndHarvest] 500
+HH_GrandKitchen.Folktails
+HH_RationWorks.IronTeeth

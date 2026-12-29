@@ -1,0 +1,42 @@
+{
+  "RecipeSpec": {
+    "Id": "HH_FoundryFeastCrate",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.HH_FoundryFeastCrate.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Corn",
+        "Amount": 1
+      },
+      {
+        "Id": "Kohlrabi",
+        "Amount": 1
+      },
+      {
+        "Id": "Cassava",
+        "Amount": 1
+      },
+      {
+        "Id": "Mushroom",
+        "Amount": 1
+      },
+      {
+        "Id": "HH_MushroomStock",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "HH_FoundryFeastCrate",
+        "Amount": 2
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/Goods/HH_FoundryFeastCrateIcon"
+  }
+}

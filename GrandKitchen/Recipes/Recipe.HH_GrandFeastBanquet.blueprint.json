@@ -1,0 +1,42 @@
+{
+  "RecipeSpec": {
+    "Id": "HH_GrandFeastBanquet",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.HH_GrandFeastBanquet.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Bread",
+        "Amount": 1
+      },
+      {
+        "Id": "WheatFlour",
+        "Amount": 1
+      },
+      {
+        "Id": "Berries",
+        "Amount": 2
+      },
+      {
+        "Id": "CattailRoot",
+        "Amount": 2
+      },
+      {
+        "Id": "Potato",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "HH_GrandFeastBanquet",
+        "Amount": 2
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/Goods/HH_GrandFeastBanquetIcon"
+  }
+}

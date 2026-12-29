@@ -1,0 +1,8 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "Buildings.Folktails",
+    "Blueprints#append": [
+      "Buildings/Food/HH_GrandKitchen/HH_GrandKitchen.Folktails.blueprint"
+    ]
+  }
+}
